@@ -2,10 +2,79 @@
 <html lang="tr">
 <head>
   <meta charset="UTF-8">
-  <title>Özgür Danışman</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESP32-CAM Robot Araba Projesi | Özgür Danışman</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f4f6f8; color: #222; line-height: 1.7; }
+    header { background: #1a252f; color: #fff; padding: 16px 24px; border-bottom: 4px solid #e67e22; }
+    .nav-wrap { max-width: 1140px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 1.3rem; font-weight: 700; color: #fff; text-decoration: none; }
+    nav a { color: #d0d7de; text-decoration: none; margin-left: 20px; font-size: 0.95rem; }
+    nav a:hover { color: #fff; }
+    .container { max-width: 1140px; margin: 28px auto; padding: 0 20px; display: grid; grid-template-columns: 1fr 300px; gap: 28px; }
+    main { background: #fff; padding: 32px; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+    h1 { font-size: 2rem; line-height: 1.25; margin-bottom: 10px; color: #111; }
+    .meta { font-size: 0.85rem; color: #666; margin-bottom: 20px; border-bottom: 1px solid #eee; padding-bottom: 12px; }
+    h2 { font-size: 1.4rem; margin: 28px 0 12px; padding-bottom: 6px; border-bottom: 2px solid #e67e22; color: #1a252f; }
+    p { margin-bottom: 16px; }
+    .hero-img { width: 100%; height: 280px; background: #e9ecef; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #666; margin-bottom: 20px; font-weight: 500; }
+    pre { background: #1e242b; color: #f8f8f2; padding: 16px; border-radius: 6px; overflow-x: auto; font-size: 0.9rem; margin: 16px 0; }
+    aside .box { background: #fff; padding: 20px; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); margin-bottom: 20px; position: sticky; top: 20px; }
+    aside h3 { font-size: 1.05rem; margin-bottom: 12px; color: #1a252f; border-bottom: 1px solid #eee; padding-bottom: 8px; }
+    aside ul { list-style: none; }
+    aside li { margin-bottom: 8px; }
+    aside a { color: #0969da; text-decoration: none; font-size: 0.92rem; }
+    aside a:hover { text-decoration: underline; }
+    @media (max-width: 850px) { .container { grid-template-columns: 1fr; } aside .box { position: static; } }
+  </style>
 </head>
 <body>
-  <h1>Merhaba, ben Özgür!</h1>
-  <p>Web sitem yayında.</p>
+  <header>
+    <div class="nav-wrap">
+      <a href="#" class="logo">Özgür Workshop</a>
+      <nav>
+        <a href="#">Ana Sayfa</a>
+        <a href="#">Projeler</a>
+        <a href="#">ESP32 / Arduino</a>
+        <a href="#">Hakkımda</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <main>
+      <h1>ESP32-CAM ile Wi-Fi Kontrollü Robot Araba Yapımı</h1>
+      <div class="meta">Yazar: Özgür Danışman • Kategori: Robotik &amp; Gömülü Sistemler</div>
+      <div class="hero-img">Buraya Proje Kapak Fotoğrafı veya Devre Şeması Gelecek</div>
+
+      <h2 id="giris">1. Proje Özeti ve Malzemeler</h2>
+      <p>Bu projede ESP32-CAM modülü ve L298N motor sürücü kullanarak tarayıcı üzerinden canlı görüntü aktaran bir robot araba yapıyoruz.</p>
+
+      <h2 id="devre">2. Devre Bağlantı Şeması</h2>
+      <p>Motor sürücü pinlerini ESP32-CAM üzerindeki uygun GPIO uçlarına aşağıdaki gibi bağlayın.</p>
+
+      <h2 id="kod">3. Arduino / ESP32 Kodu</h2>
+      <pre><code>void setup() {
+  Serial.begin(115200);
+  // Motor ve kamera başlatma kodları
+}
+
+void loop() {
+  // Web sunucu kontrol döngüsü
+}</code></pre>
+    </main>
+
+    <aside>
+      <div class="box">
+        <h3>İçindekiler</h3>
+        <ul>
+          <li><a href="#giris">1. Proje Özeti ve Malzemeler</a></li>
+          <li><a href="#devre">2. Devre Bağlantı Şeması</a></li>
+          <li><a href="#kod">3. Arduino / ESP32 Kodu</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
 </body>
 </html>
